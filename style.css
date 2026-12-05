@@ -1,0 +1,9 @@
+body{margin:0;background:#16121f;color:#f3eefc;font:17px/1.6 system-ui,Segoe UI,Arial,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:40px 22px 60px}
+h1,h2{font-family:Bangers,Impact,sans-serif;letter-spacing:1px;font-weight:400;color:#ffd23f}
+h1{font-size:52px;margin:10px 0 0}h2{font-size:28px;margin:34px 0 6px}
+.top{display:flex;align-items:center;gap:16px}.top img{width:72px;height:72px;border-radius:16px}
+.tag{font-size:20px;color:#cbb8ff;margin:4px 0 26px}
+.card{background:#231c33;border:2px solid #3a2f55;border-radius:14px;padding:18px 20px;margin:14px 0}
+a{color:#9fd0ff}footer{margin-top:44px;font-size:14px;color:#a99cc4}
+ul{padding-left:22px}
